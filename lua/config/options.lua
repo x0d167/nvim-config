@@ -1,6 +1,8 @@
 -- Map Leader key to space
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
+vim.g.netrw_liststyle = 3
+vim.g.netrw_banner = 0
 
 -- Basic options
 vim.opt.autoindent = true -- Maintain current indent on new lines
@@ -75,7 +77,7 @@ end
 -- Optional or disabled settings
 -- vim.opt.backupdir = vim.fn.stdpath("cache") .. "/vim" -- Directory for backup files
 vim.opt.spell = true -- Enable spell checking
--- vim.opt.swapfile = false            -- Disable swap file creation
+vim.opt.swapfile = false -- Disable swap file creation
 
 -- Fix markdown indentation settings
 vim.g.markdown_recommended_style = 0

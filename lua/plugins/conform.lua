@@ -6,7 +6,7 @@ require("conform").setup({
 		go = { "goimports", "gofmt", stop_after_first = true },
 		python = { "ruff_format", "ruff_fix", "ruff_organize_imports" },
 		json = { "biome", "prettier", stop_after_first = true },
-		markdown = { "prettier" },
+		markdown = {},
 		javascript = { "biome", "prettier", stop_after_first = true },
 		typescript = { "biome", "prettier", stop_after_first = true },
 		javascriptreact = { "biome", "prettier", stop_after_first = true },

@@ -1,4 +1,5 @@
 -- Enable configured LSPs in lsp/*.lua
+vim.lsp.enable("arduino")
 vim.lsp.enable("bashls")
 vim.lsp.enable("clangd")
 vim.lsp.enable("hls")
