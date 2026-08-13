@@ -18,6 +18,7 @@ require("conform").setup({
 		shell = { "shfmt", "shellcheck" },
 		rust = { "rustfmt" },
 		typst = { "typstyle" },
+		nix = { "alejandra" },
 	},
 	formatters = {
 		biome = { require_cwd = true },
